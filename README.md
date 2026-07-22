@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
  Hi, I'm Eric Oganesyan <br><br>I'm a Python learner from Armenia with a strong interest in Artificial Intelligence and Machine Learning.<br><br>Currently, I'm focused on:<br>- 🐍 Learning Python<br>- 🤖 Exploring Machine Learning and AI<br>- 💻 Building Python projects<br>- 📚 Improving my programming skills every day<br><br>My goal is to become an AI/ML Engineer and contribute to real-world intelligent applications.
 
 
